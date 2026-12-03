@@ -95,7 +95,7 @@
             <div class="flex flex-col justify-between gap-6 border-b border-ink-900/10 pb-10 lg:flex-row lg:items-end">
                 <div class="max-w-2xl">
                     <p class="eyebrow">What we do</p>
-                    <h2 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl lg:text-[58px]">
+                    <h2 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl ">
                         {{ setting('intro_heading') }}
                     </h2>
                     <p class="mt-4 max-w-xl text-base leading-relaxed text-ink-900/75">
@@ -168,10 +168,10 @@
 
                     <div class="mt-9 flex flex-wrap items-center gap-6">
                         <a href="{{ route('about') }}" class="btn-dark">Meet the team</a>
-                        <div class="flex items-center gap-3">
+                        {{-- <div class="flex items-center gap-3">
                             <span class="font-display text-2xl font-medium text-ink-900/70">Daniel Rossi</span>
                             <span class="text-[9px] uppercase tracking-[0.18em] text-ink-900/50">Founder</span>
-                        </div>
+                        </div> --}}
                     </div>
                 </div>
             </div>
@@ -255,7 +255,7 @@
             <div class="flex flex-col justify-between gap-6 border-b border-ink-900/10 pb-10 lg:flex-row lg:items-end">
                 <div class="max-w-2xl">
                     <p class="eyebrow">Selected work</p>
-                    <h2 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl lg:text-[56px]">
+                    <h2 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl ">
                         Recent House Painting Projects in Melbourne.
                     </h2>
                     <p class="mt-4 max-w-xl text-base leading-relaxed text-ink-900/75">
@@ -352,7 +352,7 @@
             <div class="flex flex-col justify-between gap-6 border-b border-ink-900/10 pb-10 lg:flex-row lg:items-end">
                 <div class="max-w-2xl">
                     <p class="eyebrow">The journal</p>
-                    <h2 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl lg:text-[56px]">
+                    <h2 class="mt-4 font-display text-4xl leading-[1.05] sm:text-5xl ">
                         Painting Tips & Colour Guides.
                     </h2>
                     <p class="mt-4 max-w-xl text-base leading-relaxed text-ink-900/75">
