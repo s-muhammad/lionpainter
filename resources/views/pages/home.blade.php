@@ -70,11 +70,11 @@
     <section class="border-b border-ink-900/10 bg-cream-100">
         <div class="shell grid gap-6 py-7 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
             @foreach ([
-                ['icon' => 'shield', 'title' => 'Fully insured', 'text' => '$20m public liability'],
-                ['icon' => 'check-circle', 'title' => 'Fixed-price quotes', 'text' => 'No surprises, ever'],
-                ['icon' => 'leaf', 'title' => 'Premium paints', 'text' => 'Low-VOC, Australian made'],
-                ['icon' => 'award', 'title' => '10-year guarantee', 'text' => 'On all workmanship'],
-            ] as $item)
+                    ['icon' => 'shield', 'title' => 'Site protection', 'text' => 'Floors and fixtures covered'],
+                    ['icon' => 'check-circle', 'title' => 'Written quotes', 'text' => 'Scope agreed before we start'],
+                    ['icon' => 'leaf', 'title' => 'Paint options', 'text' => 'Low-VOC choices available'],
+                    ['icon' => 'award', 'title' => 'Careful preparation', 'text' => 'Fill, sand and prime'],
+                ] as $item)
                 <div class="flex items-center gap-4">
                     <span class="flex h-10 w-10 shrink-0 items-center justify-center border border-gold-500/30 text-gold-600">
                         <x-icon :name="$item['icon']" class="h-4 w-4" />

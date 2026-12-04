@@ -59,7 +59,7 @@
                     </div>
                 @endif
 
-                <div class="mt-12 bg-cream-100 p-7 sm:p-9">
+                {{-- <div class="mt-12 bg-cream-100 p-7 sm:p-9">
                     <div class="flex flex-wrap items-center justify-between gap-5">
                         <div>
                             <p class="eyebrow">Our promise</p>
@@ -82,7 +82,7 @@
                             </div>
                         @endforeach
                     </div>
-                </div>
+                </div> --}}
             </div>
 
             <aside class="space-y-6 lg:sticky lg:top-32 lg:self-start">
